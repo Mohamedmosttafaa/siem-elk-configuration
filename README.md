@@ -14,4 +14,4 @@ Setup and configuration of ELK Stack SIEM on Kali Linux for real-time security m
 - Real-time auth & syslog monitoring
 
 ## Author
-Mohamed Mosttafa | The Sparks Foundation Internship | May 2026
+Mohamed Mosttafa | May 2026
